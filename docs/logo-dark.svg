@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 454 170" width="454" height="170" role="img" aria-label="callfirst">
+  <title>callfirst</title>
+  <g transform="translate(0.0 0.0) scale(1.0)"><rect x="28" y="20" width="84" height="138" rx="6" fill="none" stroke="#f2f2ee" stroke-width="8"/><circle cx="96" cy="94" r="6" fill="#f2f2ee"/>
+  <circle cx="118" cy="122" r="32" fill="#f87171"/>
+  <path d="M104 108 c3 -3 7 -3 9 0 l4 6 c2 3 1 6 -2 8 c3 7 8 12 15 15 c2 -3 5 -4 8 -2 l6 4 c3 2 3 6 0 9 c-6 6 -18 2 -29 -9 c-11 -11 -15 -23 -9 -29 z" fill="#0d1117"/></g>
+  <text x="188.0" y="104.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="#f2f2ee" textLength="241.5" lengthAdjust="spacingAndGlyphs">call first</text>
+</svg>

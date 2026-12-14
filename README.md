@@ -1,8 +1,26 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="callfirst" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>Courier scams end at the front door. So does this.</b></p>
+
+<p align="center">
+  <a href="https://callfirst-bgtj.onrender.com/try"><img alt="demo: live" src="https://img.shields.io/badge/demo-live-b91c1c?style=for-the-badge&labelColor=1f2328"></a>
+  <a href="tests"><img alt="tests: 267 passing" src="https://img.shields.io/badge/tests-267%20passing-1f6f4a?style=for-the-badge&labelColor=1f2328"></a>
+  <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-3a4048?style=for-the-badge&labelColor=1f2328"></a>
+</p>
+
+<p align="center">
+  <a href="#measured-not-demonstrated">Measured</a> •
+  <a href="#security">Security</a> •
+  <a href="#try-it-online">Try it online</a> •
+  <a href="#run-it">Run it</a>
+</p>
+
 <p align="center"><img src="submission/cover-wide.png" alt="Call First: courier scams end at the front door. So does this." width="820"></p>
-
-# Call First
-
-**Courier scams end at the front door. So does this.**
 
 **Live demo: [callfirst-bgtj.onrender.com/try](https://callfirst-bgtj.onrender.com/try)**
 (a free instance: the first load after a quiet spell takes about a minute)
